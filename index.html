@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayow Veterinary Surgery | Expert Pet Care</title>
+  <meta name="description" content="Mayow Veterinary Surgery – compassionate, expert care for your pets. Based in South London, serving cats, dogs, rabbits and small animals." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mayow Veterinary Surgery home">
+        <div class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="18" cy="18" r="18" fill="#2E7D6B"/>
+            <path d="M10 20c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="12" cy="14" r="2.2" fill="#fff"/>
+            <circle cx="24" cy="14" r="2.2" fill="#fff"/>
+            <ellipse cx="18" cy="23" rx="3.5" ry="2" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Mayow</span>
+          <span class="logo-sub">Veterinary Surgery</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#team" class="nav-link">Our Team</a></li>
+          <li class="has-dropdown">
+            <a href="#pet-care" class="nav-link">Pet Care <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M2 4l4 4 4-4"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#dogs">Dogs</a></li>
+              <li><a href="#cats">Cats</a></li>
+              <li><a href="#rabbits">Rabbits</a></li>
+              <li><a href="#small-animals">Small Animals</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:02086983261" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 0167.07 2 2 0 012 2.18v3"/><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 010 2.18v-3a2 2 0 011.45-1.932l4.5-2.5a2 2 0 012.45.45l2 2.72a16 16 0 006.73 6.73l2.72 2a2 2 0 01.45 2.45l-2.5 4.5A2 2 0 0122 19.07"/></svg>
+          020 8698 3261
+        </a>
+        <a href="#contact" class="btn btn-primary">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-slider" id="hero-slider">
+
+        <div class="hero-slide active">
+          <div class="hero-bg" style="background-image:url('images/hero-1.jpg')"></div>
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <span class="hero-badge">Trusted Since 1988</span>
+            <h1>Expert Care<br/>for Your Beloved Pets</h1>
+            <p>Compassionate veterinary services for dogs, cats, rabbits and small animals. Your pet's health is our priority.</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary btn-lg">Book Appointment</a>
+              <a href="#services" class="btn btn-outline-white btn-lg">Our Services</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide">
+          <div class="hero-bg" style="background-image:url('images/hero-2.jpg')"></div>
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <span class="hero-badge">Preventive Care</span>
+            <h1>Keeping Your Pets<br/>Healthy &amp; Happy</h1>
+            <p>Regular check-ups, vaccinations and preventive treatments to keep your furry family members in peak condition.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary btn-lg">View Services</a>
+              <a href="#about" class="btn btn-outline-white btn-lg">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide">
+          <div class="hero-bg" style="background-image:url('images/hero-3.jpg')"></div>
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <span class="hero-badge">Emergency Care</span>
+            <h1>Here When You<br/>Need Us Most</h1>
+            <p>We understand emergencies don't wait. Our experienced team is equipped to handle urgent situations with care.</p>
+            <div class="hero-actions">
+              <a href="tel:02086983261" class="btn btn-primary btn-lg">Call Now</a>
+              <a href="#contact" class="btn btn-outline-white btn-lg">Get Directions</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-dots" id="hero-dots">
+        <button class="hero-dot active" aria-label="Slide 1"></button>
+        <button class="hero-dot" aria-label="Slide 2"></button>
+        <button class="hero-dot" aria-label="Slide 3"></button>
+      </div>
+
+      <button class="hero-arrow hero-prev" id="hero-prev" aria-label="Previous slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="hero-arrow hero-next" id="hero-next" aria-label="Next slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </section>
+
+    <!-- ========== QUICK INFO BAR ========== -->
+    <section class="info-bar">
+      <div class="container info-bar-grid">
+        <div class="info-bar-item">
+          <div class="info-bar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <strong>Opening Hours</strong>
+            <span>Mon–Fri: 8:30am – 7:00pm<br/>Sat: 9:00am – 1:00pm</span>
+          </div>
+        </div>
+        <div class="info-bar-item">
+          <div class="info-bar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 010 2.18v-3a2 2 0 011.45-1.932l4.5-2.5a2 2 0 012.45.45l2 2.72a16 16 0 006.73 6.73l2.72 2a2 2 0 01.45 2.45l-2.5 4.5A2 2 0 0122 19.07"/></svg>
+          </div>
+          <div>
+            <strong>Emergency Line</strong>
+            <span>020 8698 3261<br/>Available 24/7</span>
+          </div>
+        </div>
+        <div class="info-bar-item">
+          <div class="info-bar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <strong>Location</strong>
+            <span>2 Stanstead Road<br/>London SE23 1HJ</span>
+          </div>
+        </div>
+        <div class="info-bar-item">
+          <div class="info-bar-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <strong>Email Us</strong>
+            <span>info@mayowvets.co.uk<br/>We reply within 24hrs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Offer</span>
+          <h2>Comprehensive Veterinary Services</h2>
+          <p>From routine check-ups to complex procedures, our experienced team provides exceptional care for every stage of your pet's life.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card" data-aos="fade-up">
+            <div class="service-icon service-icon--green">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Consultations &amp; Check-ups</h3>
+            <p>Thorough health assessments to catch issues early and keep your pet in optimal health year-round.</p>
+            <a href="#contact" class="service-link">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon service-icon--blue">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            </div>
+            <h3>Vaccinations</h3>
+            <p>Core and lifestyle vaccines to protect your pet from serious, preventable diseases throughout their life.</p>
+            <a href="#contact" class="service-link">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-icon service-icon--amber">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            </div>
+            <h3>Surgery</h3>
+            <p>State-of-the-art surgical facilities for routine procedures like neutering through to complex operations.</p>
+            <a href="#contact" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-icon service-icon--purple">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Dental Care</h3>
+            <p>Professional dental cleaning, extractions and oral health advice to prevent painful dental disease.</p>
+            <a href="#contact" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="service-icon service-icon--teal">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Diagnostics &amp; Imaging</h3>
+            <p>In-house X-ray, ultrasound and laboratory testing for fast, accurate diagnosis and treatment planning.</p>
+            <a href="#contact" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon service-icon--red">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Emergency &amp; Critical Care</h3>
+            <p>Prompt, expert emergency treatment when your pet needs it most. Our team is trained for critical situations.</p>
+            <a href="tel:02086983261" class="service-link">Call Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-icon service-icon--orange">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <h3>Preventive Care</h3>
+            <p>Flea, worm and parasite treatments, microchipping and nutrition advice to protect your pet proactively.</p>
+            <a href="#contact" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+          <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-icon service-icon--indigo">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Pet Health Plans</h3>
+            <p>Affordable monthly plans covering annual vaccinations, flea &amp; worm treatments and regular health checks.</p>
+            <a href="#contact" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-main">
+            <img src="images/about-main.jpg" alt="Veterinarian examining a dog" loading="lazy" />
+          </div>
+          <div class="about-image-accent">
+            <img src="images/about-accent.jpg" alt="Happy cat at the vet" loading="lazy" />
+          </div>
+          <div class="about-badge-float">
+            <span class="about-badge-number">35+</span>
+            <span class="about-badge-text">Years of Expert Care</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">About Mayow Vets</span>
+          <h2>South London's Trusted Veterinary Practice</h2>
+          <p class="about-lead">Since 1988, Mayow Veterinary Surgery has been caring for the pets of Forest Hill and the surrounding area with skill, compassion and dedication.</p>
+          <p>We are a small, friendly independent practice committed to providing the highest standard of veterinary care. Our experienced team treats every patient as their own, giving your pet the individual attention they deserve.</p>
+          <p>We use the latest diagnostic equipment and clinical techniques while maintaining a personal, stress-free approach that keeps both you and your pet at ease.</p>
+
+          <ul class="about-features">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              RCVS-accredited, independently owned practice
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Experienced, caring vets and nurses
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Modern diagnostic and surgical facilities
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Transparent pricing with no hidden charges
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Pet insurance accepted from all major providers
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary btn-lg">Meet the Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="35">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="12000">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Happy Pets Treated</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="8">0</span><span class="stat-suffix"></span>
+          <span class="stat-label">Expert Vets &amp; Nurses</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TEAM ========== -->
+    <section class="team section" id="team">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Experts</span>
+          <h2>Meet Our Dedicated Team</h2>
+          <p>Our vets and nurses bring years of experience, specialist knowledge and genuine passion for animal welfare.</p>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="images/team-1.jpg" alt="Dr. Sarah Mitchell – Lead Vet" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Dr. Sarah Mitchell</h3>
+              <span class="team-role">Lead Veterinary Surgeon</span>
+              <p>BVSc MRCVS – Over 20 years experience. Special interest in soft tissue surgery and feline medicine.</p>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="images/team-2.jpg" alt="Dr. James Okafor – Vet Surgeon" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Dr. James Okafor</h3>
+              <span class="team-role">Veterinary Surgeon</span>
+              <p>BVSc MRCVS – Specialist in canine orthopaedics and diagnostic imaging with 15 years of practice.</p>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="images/team-3.jpg" alt="Nurse Emma Clarke – Senior Nurse" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Emma Clarke</h3>
+              <span class="team-role">Senior Veterinary Nurse</span>
+              <p>RVN – Passionate about patient recovery, nurse-led consultations and client education.</p>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="images/team-4.jpg" alt="Dr. Priya Patel – Vet Surgeon" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Dr. Priya Patel</h3>
+              <span class="team-role">Veterinary Surgeon</span>
+              <p>BVetMed MRCVS – Special interests in exotic animals and rabbit medicine. Caring and thorough approach.</p>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Client Reviews</span>
+          <h2>What Pet Owners Say</h2>
+          <p>Don't just take our word for it — hear from the families who trust us with their most precious companions.</p>
+        </div>
+
+        <div class="testimonials-wrapper">
+          <div class="testimonials-track" id="testimonials-track">
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>"The team at Mayow Vets are absolutely wonderful. They treated our elderly Labrador with such kindness and professionalism. We wouldn't go anywhere else."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">SR</div>
+                <div>
+                  <strong>Susan Richards</strong>
+                  <span>Dog owner, Forest Hill</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>"Brilliant local vets. Dr. Mitchell diagnosed our cat's issue quickly and the surgery went perfectly. The follow-up care was exceptional. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">MP</div>
+                <div>
+                  <strong>Marcus Patterson</strong>
+                  <span>Cat owner, Sydenham</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>"We've been coming here for 10 years with three different dogs. The whole practice is friendly, knowledgeable and genuinely care about your pet's wellbeing."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">TJ</div>
+                <div>
+                  <strong>Tracy Johnson</strong>
+                  <span>Dog owner, Catford</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>"When our rabbit needed emergency treatment, the team were calm, reassuring and incredibly skilled. She made a full recovery. We are so grateful."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">AL</div>
+                <div>
+                  <strong>Amelia Lewis</strong>
+                  <span>Rabbit owner, Honor Oak</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>"Fair prices, no pressure and genuinely expert advice. The health plan has saved us money and our dog gets the preventive care he needs. Fantastic practice."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">DN</div>
+                <div>
+                  <strong>David Nguyen</strong>
+                  <span>Dog owner, Lewisham</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="testimonials-nav">
+            <button class="testimonials-prev" id="testimonials-prev" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonials-dots" id="testimonials-dots"></div>
+            <button class="testimonials-next" id="testimonials-next" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PET CARE SECTION ========== -->
+    <section class="pet-care section" id="pet-care">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Pets We Care For</span>
+          <h2>Care for Every Companion</h2>
+          <p>Whether you have a dog, cat, rabbit or small animal, our experienced team is here to help.</p>
+        </div>
+
+        <div class="pet-care-grid">
+          <div class="pet-care-card" id="dogs">
+            <div class="pet-care-img">
+              <img src="images/pet-dog.jpg" alt="Dogs" loading="lazy" />
+              <div class="pet-care-overlay">
+                <a href="#contact" class="btn btn-primary">Book Appointment</a>
+              </div>
+            </div>
+            <div class="pet-care-body">
+              <h3>Dogs</h3>
+              <p>From puppies to seniors, we provide vaccinations, neutering, dental care, surgery and preventive treatments.</p>
+            </div>
+          </div>
+
+          <div class="pet-care-card" id="cats">
+            <div class="pet-care-img">
+              <img src="images/pet-cat.jpg" alt="Cats" loading="lazy" />
+              <div class="pet-care-overlay">
+                <a href="#contact" class="btn btn-primary">Book Appointment</a>
+              </div>
+            </div>
+            <div class="pet-care-body">
+              <h3>Cats</h3>
+              <p>Specialist feline care including cat-friendly handling, vaccinations, microchipping and health checks.</p>
+            </div>
+          </div>
+
+          <div class="pet-care-card" id="rabbits">
+            <div class="pet-care-img">
+              <img src="images/pet-rabbit.jpg" alt="Rabbits" loading="lazy" />
+              <div class="pet-care-overlay">
+                <a href="#contact" class="btn btn-primary">Book Appointment</a>
+              </div>
+            </div>
+            <div class="pet-care-body">
+              <h3>Rabbits</h3>
+              <p>Expert rabbit care including RVHD vaccinations, dental treatment and neutering for your bunny.</p>
+            </div>
+          </div>
+
+          <div class="pet-care-card" id="small-animals">
+            <div class="pet-care-img">
+              <img src="images/pet-small.jpg" alt="Small Animals" loading="lazy" />
+              <div class="pet-care-overlay">
+                <a href="#contact" class="btn btn-primary">Book Appointment</a>
+              </div>
+            </div>
+            <div class="pet-care-body">
+              <h3>Small Animals</h3>
+              <p>Guinea pigs, hamsters, gerbils and more. We offer specialist exotic care for all small pets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Book an Appointment</h2>
+          <p>We'd love to hear from you. Fill in the form and a member of our team will be in touch within one working day.</p>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <span>2 Stanstead Road, Forest Hill<br/>London SE23 1HJ</span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 010 2.18v-3a2 2 0 011.45-1.932l4.5-2.5a2 2 0 012.45.45l2 2.72a16 16 0 006.73 6.73l2.72 2a2 2 0 01.45 2.45l-2.5 4.5A2 2 0 0122 19.07"/></svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <span><a href="tel:02086983261">020 8698 3261</a></span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:info@mayowvets.co.uk">info@mayowvets.co.uk</a></span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon–Fri: 8:30am – 7:00pm<br/>Saturday: 9:00am – 1:00pm<br/>Sunday: Closed</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              title="Mayow Veterinary Surgery location map"
+              src="https://maps.google.com/maps?q=2+Stanstead+Road+Forest+Hill+London+SE23+1HJ&output=embed"
+              width="100%"
+              height="220"
+              style="border:0;border-radius:12px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="020 8698 3261" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="jane@email.com" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pet-name">Pet's Name</label>
+                <input type="text" id="pet-name" name="pet-name" placeholder="Buddy" />
+              </div>
+              <div class="form-group">
+                <label for="pet-type">Type of Pet</label>
+                <select id="pet-type" name="pet-type">
+                  <option value="">Select pet type</option>
+                  <option value="dog">Dog</option>
+                  <option value="cat">Cat</option>
+                  <option value="rabbit">Rabbit</option>
+                  <option value="small-animal">Small Animal</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option value="consultation">Consultation / Check-up</option>
+                <option value="vaccination">Vaccination</option>
+                <option value="surgery">Surgery</option>
+                <option value="dental">Dental Care</option>
+                <option value="emergency">Emergency</option>
+                <option value="preventive">Preventive Care</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Additional Information</label>
+              <textarea id="message" name="message" rows="4" placeholder="Please describe your pet's condition or any questions you have..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Appointment Request
+            </button>
+            <p class="form-note">We'll confirm your appointment within one working day. For emergencies, please call us directly.</p>
+            <div class="form-success" id="form-success" hidden>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Thank you! We'll be in touch shortly to confirm your appointment.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container footer-top-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo logo--light">
+            <div class="logo-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="18" fill="#2E7D6B"/>
+                <path d="M10 20c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="12" cy="14" r="2.2" fill="#fff"/>
+                <circle cx="24" cy="14" r="2.2" fill="#fff"/>
+                <ellipse cx="18" cy="23" rx="3.5" ry="2" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Mayow</span>
+              <span class="logo-sub">Veterinary Surgery</span>
+            </div>
+          </a>
+          <p>Compassionate, expert veterinary care for cats, dogs, rabbits and small animals in Forest Hill and South London since 1988.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Consultations</a></li>
+            <li><a href="#services">Vaccinations</a></li>
+            <li><a href="#services">Surgery</a></li>
+            <li><a href="#services">Dental Care</a></li>
+            <li><a href="#services">Diagnostics</a></li>
+            <li><a href="#services">Emergency Care</a></li>
+            <li><a href="#services">Pet Health Plans</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pet Care</h4>
+          <ul>
+            <li><a href="#dogs">Dogs</a></li>
+            <li><a href="#cats">Cats</a></li>
+            <li><a href="#rabbits">Rabbits</a></li>
+            <li><a href="#small-animals">Small Animals</a></li>
+            <li><a href="#pet-care">Exotic Pets</a></li>
+          </ul>
+          <h4 style="margin-top:1.5rem;">Practice</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Monday</span><span>8:30am – 7:00pm</span></li>
+            <li><span>Tuesday</span><span>8:30am – 7:00pm</span></li>
+            <li><span>Wednesday</span><span>8:30am – 7:00pm</span></li>
+            <li><span>Thursday</span><span>8:30am – 7:00pm</span></li>
+            <li><span>Friday</span><span>8:30am – 7:00pm</span></li>
+            <li><span>Saturday</span><span>9:00am – 1:00pm</span></li>
+            <li><span>Sunday</span><span class="closed">Closed</span></li>
+          </ul>
+          <a href="tel:02086983261" class="btn btn-primary footer-cta">Call 020 8698 3261</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 Mayow Veterinary Surgery. All rights reserved. Registered in England &amp; Wales.</p>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
